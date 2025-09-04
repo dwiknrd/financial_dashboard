@@ -121,9 +121,10 @@ def revenue_trend(symbol: str, financials: pd.DataFrame):
     Instruksi:
     - Sumbu X adalah 'date'
     - Sumbu Y adalah 'revenue'
+    - PENTING: Simpan plot ke dalam variabel bernama `fig`. Contoh: `fig, ax = plt.subplots()`
 
     Tulis HANYA kode Python yang bisa langsung dieksekusi. Jangan sertakan penjelasan apapun.
-
+    
 
 
 
@@ -133,7 +134,7 @@ def revenue_trend(symbol: str, financials: pd.DataFrame):
     with st.expander("📊 Visualisasi Tren Pendapatan"):
         exec_locals = {}
         exec(code, {}, exec_locals)
-        # st.pyplot(exec_locals["fig"])
+        st.pyplot(exec_locals["fig"])
 
 
 def trend_analysis(financials: pd.DataFrame):
